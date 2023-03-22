@@ -2,6 +2,8 @@
 
 `Here I document whatever I study/read for implementing the algorithms. (contains theoretical and coding concepts of what I implement)`
 
+[More about Evolution and Genetics.(A document I wrote)](https://github.com/Study-Stuffs/Evolution-and-Genetics)
+
 Term | Description
 --- | ---
 Evolution | The process by which modern organisms have descended <br> from ancient organisms over time.
@@ -38,7 +40,7 @@ ES is one type of black-box optimization algorithm, born in the family of EA.
    [To-be referred](http://www.iba.t.u-tokyo.ac.jp/english/EDA.htm)
 
 ### 1.4 Differential Evolution
-> DE is a population-based method that is widely used to solve various types of optimsation problems.It generates new offspring by recombining solutions under certain conditions, unlike the other EAs that produce offspring by perturbing the solutions with scaled difference vectors. DE is considered a robust and simple algorithm because its search process is governed by few algorithm-specific parameters, such as *scaling factor* and *crossover rate*.
+> DE is a population-based method that is widely used to solve various types of optimization problems.It generates new offspring by recombining solutions under certain conditions, unlike the other EAs that produce offspring by perturbing the solutions with scaled difference vectors. DE is considered a robust and simple algorithm because its search process is governed by a few algorithm-specific parameters, such as *scaling factor* and *crossover rate*.
 ![DE](https://ars.els-cdn.com/content/image/1-s2.0-S111001682100613X-gr2.jpg)
 
 
@@ -48,5 +50,5 @@ Frame work | Language | Description
 --- | --- | ---
 DEAP | Python | Distributed Evolutionary Algorithms in Python offers good support for GAs and ESs.
 ECJ  | Java   | Evolutionary Computation in Java has particular strength in GP.
-EO   | C++    | Evolving Objects is an established general purpose EA library.
+EO   | C++    | Evolving Objects is an established general-purpose EA library.
 HeuristicLab | C# | HeuristicLab implements many of the common EA varieties and also has support for other <br> population-based metaheuristics. 
